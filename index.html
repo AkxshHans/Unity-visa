@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Unity Visa | Trusted Visa & Immigration Experts</title>
+<meta name="description" content="THE UNITY VISA is a trusted visa & immigration consultancy offering UK, USA, Canada, Australia & Europe study, tourist, PR, spouse and family visas with free counselling and expert guidance." />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f7f9fc;
+  color: #1e293b;
+  line-height: 1.7;
+}
+body {
+  transition: background-color 0.6s ease;
+}
+
+body.scrolled {
+  background-color: #f1f5ff; /* soft bluish tone */
+}
+
+
+:root {
+  --primary: #0a84ff;
+  --dark: #0f172a;
+  --light: #ffffff;
+  --accent: #22c55e;
+  --muted: #64748b;
+}
+
+header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* .logo img {
+  height: 55px;
+} */
+ .logo img {
+  height: 60px;        /* controls logo size */
+  width: auto;        /* keeps aspect ratio */
+  object-fit: contain;
+  display: block;
+}
+
+
+.logo h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  color: #fff;
+  text-align: center;
+  padding: 130px 20px;
+  background: linear-gradient(rgba(10,132,255,0.9), rgba(37,99,235,0.9)), url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 820px;
+  margin: auto;
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+.hero .cta {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+nav ul li a {
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--primary);
+  transform: translateY(-2px);
+  text-shadow: 0 4px 12px rgba(10,132,255,0.35);
+}
+
+
+.btn {
+  padding: 14px 34px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #fff;
+  color: var(--primary);
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+section {
+  padding: 90px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title h3 {
+  font-size: 36px;
+  color: var(--dark);
+}
+
+.section-title p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.trust {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.trust-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.trust-card h2 {
+  color: var(--primary);
+  font-size: 40px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+.video-section {
+  width: 100%;
+  background: white;
+  overflow: hidden;
+}
+
+.video-section video {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+}
+
+.video-section video {
+  height: 80vh;
+}
+
+/* .video-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+} */
+
+
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 32px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card i {
+  font-size: 36px;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.testimonial {
+  background: #fff;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-box {
+  background: #fff;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+form button {
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+footer {
+  background: var(--dark);
+  color: #cbd5f5;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.popup-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  max-width: 420px;
+  text-align: center;
+}
+
+.popup-box button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: #fff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+@media(max-width:900px) {
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  .hero {
+    padding: 100px 15px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .section-title h3 {
+    font-size: 28px;
+  }
+
+  .trust-card h2 {
+    font-size: 32px;
+  }
+
+  .btn {
+    padding: 12px 26px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:480px) {
+  .logo h1 {
+    font-size: 18px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  section {
+    padding: 65px 15px;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+}
+  nav ul {
+    display: ;
+  }
+  .hero h2 {
+    font-size: 34px;
+  }
+  @media(max-width:900px) {
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    gap: 18px;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 100px 15px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+}
+
+.cookie-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 18px 26px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 900px;
+  width: calc(100% - 40px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  z-index: 3000;
+  animation: slideUp 0.6s ease;
+}
+
+.cookie-bar p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cookie-bar a {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+.cookie-bar button {
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  white-space: nowrap;
+}
+
+.cookie-bar button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (max-width: 600px) {
+  .cookie-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
+
+.cookie-bar {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+
+
+</style>
+</head>
+<body>
+<div class="popup" id="popup"><div class="popup-box" data-aos="zoom-in"><h2>Welcome to The Unity Visa</h2><p>95% success rate • Trusted by 500+ students • Transparent process</p><button onclick="closePopup()">Start Your Journey</button></div></div>
+<header><div class="nav"><div class="logo"><img src="WhatsApp Image 2026-02-08 at 1.22.28 PM.jpeg" alt="The Unity Visa Logo"><h1>THE UNITY VISA</h1></div><nav><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
+<section class="hero"><h2 data-aos="fade-up">Your Key To The Future</h2><p data-aos="fade-up" data-aos-delay="150">THE UNITY VISA helps students, professionals and families achieve their international dreams through honest counselling, expert visa filing and complete interview preparation.</p><div class="cta" data-aos="fade-up" data-aos-delay="300"><a href="#contact" class="btn btn-primary">Free Counselling</a><a href="#services" class="btn btn-outline">Explore Services</a></div></section>
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <video autoplay muted loop playsinline>
+    <source src="7429830-hd_1920_1080_25fps.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+<section><div class="container"><div class="trust"><div class="trust-card" data-aos="fade-up"><h2>95%</h2><p>Visa Success Rate</p></div><div class="trust-card" data-aos="fade-up" data-aos-delay="100"><h2>500+</h2><p>Happy Clients</p></div><div class="trust-card" data-aos="fade-up" data-aos-delay="200"><h2>10+</h2><p>Countries</p></div><div class="trust-card" data-aos="fade-up" data-aos-delay="300"><h2>100%</h2><p>Transparency</p></div></div></div></section>
+<section id="about" style="background:#f1f5ff"><div class="container"><div class="section-title"><h3>About THE UNITY VISA</h3><p>Trusted Visa & Immigration Consultancy</p></div><div class="about-grid"><div data-aos="fade-right"><p><strong>THE UNITY VISA</strong> is a professional visa consultancy based in Jalandhar, Punjab, dedicated to helping students and individuals build a successful future abroad.</p><p>Founded and led by <strong>Chander Parkash</strong>, we focus on transparency, correct documentation, and genuine guidance — no fake promises.</p><p>We assist clients from counselling to visa approval, ensuring clarity and confidence at every step.</p></div><div class="about-box" data-aos="fade-left"><h4>Why Clients Trust Us</h4><p>✔ Free & honest counselling</p><p>✔ Expert visa filing (all countries)</p><p>✔ Interview preparation support</p><p>✔ High success-focused approach</p></div></div></div></section>
+
+<!-- Inline Premium Visual Strip -->
+<section style="padding:40px 0;background:#ffffff">
+  <div class="container" style="display:flex;gap:20px;flex-wrap:wrap;justify-content:center">
+    <img src="img1.png" alt="Students Abroad" style="width:280px;border-radius:18px;box-shadow:0 15px 35px rgba(0,0,0,0.15)">
+    <img src="img2.png" alt="University Campus" style="width:280px;border-radius:18px;box-shadow:0 15px 35px rgba(0,0,0,0.15)">
+    <img src="img3.png" alt="Visa Consultation" style="width:280px;border-radius:18px;box-shadow:0 15px 35px rgba(0,0,0,0.15)">
+    <img src="img4.png" alt="Visa Consultation" style="width:280px;border-radius:18px;box-shadow:0 15px 35px rgba(0,0,0,0.15)">
+
+  </div>
+</section>
+
+<section id="services"><div class="container"><div class="section-title"><h3>Our Visa Services</h3><p>Study • Tourist • Work • PR • Spouse</p></div><div class="services">
+<!-- Interactive quick-action buttons -->
+<div class="service-card" style="grid-column:1/-1;background:linear-gradient(135deg,#0a84ff,#2563eb);color:#fff">
+  <h3 style="margin-bottom:10px">Start Your Visa Journey Today</h3>
+  <p style="margin-bottom:20px">Book free counselling, get profile evaluation, and know the right country for you.</p>
+  <a href="#contact" class="btn btn-primary" style="margin-right:10px">Free Counselling</a>
+  <a href="https://wa.me/919041216609" class="btn btn-outline">WhatsApp Now</a>
+</div><div class="service-card" data-aos="zoom-in"><i class="fas fa-graduation-cap"></i><h4>Study Visa</h4><p>UK, USA, Canada, Australia</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-user-graduate"></i><h4>Career Counselling</h4><p>Profile evaluation & country guidance</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-plane"></i><h4>Tourist Visa</h4><p>USA, UK, Canada, Europe & more</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-briefcase"></i><h4>Work / PR Visa</h4><p>Professional & PR pathways</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="400"><i class="fas fa-users"></i><h4>Parents & Spouse Visa</h4><p>Family immigration services</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="500"><i class="fas fa-file"></i><h4>Visa Filing</h4><p>All countries with documentation</p></div><div class="service-card" data-aos="zoom-in" data-aos-delay="600"><i class="fas fa-comments"></i><h4>Interview Preparation</h4><p>Mock interviews & confidence building</p></div></div></div></section>
+
+<!-- Country Trust Strip -->
+<section style="padding:50px 20px;background:#f1f5ff">
+  <div class="container" style="display:flex;justify-content:space-around;flex-wrap:wrap;gap:25px;text-align:center">
+    <div><img src="https://flagcdn.com/w80/ca.png"><p>Canada</p></div>
+    <div><img src="https://flagcdn.com/w80/us.png"><p>USA</p></div>
+    <div><img src="https://flagcdn.com/w80/gb.png"><p>UK</p></div>
+    <div><img src="https://flagcdn.com/w80/au.png"><p>Australia</p></div>
+    <div><img src="https://flagcdn.com/w80/eu.png"><p>Europe</p></div>
+  </div>
+</section>
+
+<!-- Process Timeline -->
+<section style="background:#ffffff">
+  <div class="container">
+    <div class="section-title">
+      <h3>Our Simple Visa Process</h3>
+      <p>Clear steps • No confusion • Full transparency</p>
+    </div>
+    <div class="trust">
+      <div class="trust-card"><h2>01</h2><p>Free Counselling & Profile Review</p></div>
+      <div class="trust-card"><h2>02</h2><p>Country, Course & Visa Strategy</p></div>
+      <div class="trust-card"><h2>03</h2><p>Documentation & Visa Filing</p></div>
+      <div class="trust-card"><h2>04</h2><p>Interview Prep & Final Approval</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" style="background:#f8fafc"><div class="container"><div class="section-title"><h3>Real Success Stories</h3><p>Proof that we deliver results</p></div><div class="testimonials"><div class="testimonial" data-aos="fade-up"><p>"My Canada study visa got approved in first attempt. Honest guidance and perfect documentation."</p><strong>— Amanpreet K.</strong></div><div class="testimonial" data-aos="fade-up" data-aos-delay="150"><p>"No fake hopes. They told me the truth and still got my UK visa approved."</p><strong>— Simran J.</strong></div><div class="testimonial" data-aos="fade-up" data-aos-delay="300"><p>"Best consultancy in Jalandhar. Transparent fees and full support."</p><strong>— Rohit S.</strong></div></div></div></section>
+<!-- FAQ Section -->
+<section style="background:#f1f5ff">
+  <div class="container">
+    <div class="section-title">
+      <h3>Frequently Asked Questions</h3>
+      <p>Everything students & families usually ask</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-box">
+        <h4>Is counselling really free?</h4>
+        <p>Yes. We provide honest, no-obligation counselling so you can decide confidently.</p>
+        <h4 style="margin-top:20px">Do you guarantee visas?</h4>
+        <p>No one can legally guarantee visas. We guarantee correct process, documentation and guidance.</p>
+      </div>
+      <div class="about-box">
+        <h4>Which countries do you deal with?</h4>
+        <p>Canada, USA, UK, Australia and major European countries.</p>
+        <h4 style="margin-top:20px">Do you help with interviews?</h4>
+        <p>Yes. Mock interviews and confidence training are included.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Social Media Presence -->
+<section style="background:#ffffff">
+  <div class="container">
+    <div class="section-title">
+      <h3>Connect With Us on Social Media</h3>
+      <p>Follow us for visa updates, success stories & student guidance</p>
+    </div>
+    <div style="display:flex;justify-content:center;gap:40px;flex-wrap:wrap;text-align:center">
+      <a href="https://www.instagram.com/theunityvisa?igsh=MWUyaTJyNDNubWk0eA==" target="_blank" style="text-decoration:none;color:#1e293b">
+        <div style="background:#f7f9fc;padding:30px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,0.12);width:260px">
+          <i class="fab fa-instagram" style="font-size:42px;color:#e1306c;margin-bottom:15px"></i>
+          <h4>@theunityvisa</h4>
+          <p style="color:#64748b;margin-top:10px">Daily visa tips, approvals & student journeys</p>
+          <span style="display:inline-block;margin-top:15px;color:#0a84ff;font-weight:600">Follow on Instagram →</span>
+        </div>
+      </a>
+      <a href="https://wa.me/919041216609" target="_blank" style="text-decoration:none;color:#1e293b">
+        <div style="background:#f7f9fc;padding:30px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,0.12);width:260px">
+          <i class="fab fa-whatsapp" style="font-size:42px;color:#25d366;margin-bottom:15px"></i>
+          <h4>WhatsApp Support</h4>
+          <p style="color:#64748b;margin-top:10px">Instant counselling & quick query resolution</p>
+          <span style="display:inline-block;margin-top:15px;color:#0a84ff;font-weight:600">Chat Now →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact"><div class="container"><div class="section-title"><h3>Get Free Counselling</h3><p>Your first step toward going abroad</p></div><div class="contact-grid"><div class="contact-box" data-aos="fade-right"><p><strong>Company:</strong> THE UNITY VISA</p><p><strong>Owner:</strong> Chander Parkash</p><p><strong>Phone:</strong> 9041216609</p><p><strong>Email:</strong> unityvisaservices@gmail.com</p><p><strong>Address:</strong> VPO Nagar, Tehsil Phillaur, Distt Jalandhar</p><p><strong>Instagram:</strong> <a href="https://www.instagram.com/theunityvisa?igsh=MWUyaTJyNDNubWk0eA==" target="_blank">@theunityvisa</a></p></div><div class="contact-box" data-aos="fade-left"><form><input type="text" placeholder="Your Name" required><input type="tel" placeholder="Phone Number" required><textarea rows="4" placeholder="Your Message"></textarea><button type="submit">Request Callback</button></form></div></div></div></section>
+<!-- CTA Band -->
+<section style="padding:70px 20px;background:linear-gradient(135deg,#0a84ff,#2563eb);color:#fff;text-align:center">
+  <h2 style="font-size:34px;margin-bottom:15px">Your Future Starts With One Right Decision</h2>
+  <p style="max-width:700px;margin:0 auto 30px">Thousands dream of studying abroad, but only those with the right guidance succeed. Let us guide you the right way.</p>
+  <a href="#contact" class="btn btn-primary">Book Free Counselling</a>
+  <a href="https://wa.me/919041216609" class="btn btn-outline" style="margin-left:15px">Chat on WhatsApp</a>
+</section>
+
+<footer><p>© 2026 The Unity Visa. Designed as a premium ₹1,00,000 professional website.</p></footer>
+<a class="whatsapp" href="https://wa.me/919041216609" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,
+    duration: 900
+  });
+
+  function closePopup() {
+    document.getElementById('popup').style.display = 'none';
+  }
+</script>
+
+<script>
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 80) {
+      document.body.classList.add("scrolled");
+    } else {
+      document.body.classList.remove("scrolled");
+    }
+  });
+</script>
+<div class="cookie-bar" id="cookieBar">
+  <p>
+    We use cookies to improve your browsing experience, analyze traffic, and serve relevant content.
+    <a href="#" target="_blank">Learn more</a>
+  </p>
+  <button onclick="acceptCookies()">Accept</button>
+</div>
+
+<script>
+  function acceptCookies() {
+    const bar = document.getElementById("cookieBar");
+
+    // save user choice
+    localStorage.setItem("cookiesAccepted", "true");
+
+    // smooth hide animation
+    bar.style.opacity = "0";
+    bar.style.transform = "translate(-50%, 20px)";
+
+    setTimeout(() => {
+      bar.style.display = "none";
+    }, 400);
+  }
+
+  window.addEventListener("load", () => {
+    if (localStorage.getItem("cookiesAccepted") === "true") {
+      document.getElementById("cookieBar").style.display = "none";
+    }
+  });
+</script>
+
+
+</body>
+</html>
